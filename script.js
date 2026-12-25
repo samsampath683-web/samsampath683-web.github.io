@@ -243,7 +243,7 @@
     if (!text) return;
     try {
       await navigator.clipboard.writeText(text);
-      status.textContent = 'Brief copied. Paste it in a message to @_sam_story__ on Instagram.';
+      status.textContent = 'Brief copied. Paste it in a message to @_sam__story on Instagram.';
     } catch { status.textContent = 'Copying is blocked in this browser. Use the email button instead.'; }
   });
 }
