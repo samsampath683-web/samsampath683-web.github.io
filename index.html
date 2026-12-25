@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sam Story</title>
+<meta name="claude:search" content="Portfolio website of Sam Story, a video editor and graphic designer. Visitors wipe between graded and original footage, scrub films with the mouse, open full films, see the software used and write a project brief. Black and gold glass look.">
+<meta name="description" content="Sam Story makes AI films, edits, posters, logo animation and landing pages for brands. Watch the showreel and send your brief.">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,100..900&family=Instrument+Sans:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#work">Skip to work</a>
+<div class="glow" aria-hidden="true"></div>
+
+<nav class="nav glass" aria-label="Main">
+  <a class="logo" href="#top"><img src="img/logo.webp" width="480" height="310" alt="Sam Story, home"></a>
+  <button id="menu" class="menu" type="button" aria-expanded="false" aria-controls="links">Menu</button>
+  <ul id="links">
+    <li><a href="#work">Work</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#software">Software</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a class="btn" href="#contact">Start a project</a></li>
+  </ul>
+</nav>
+
+<header id="top" class="hero">
+  <video id="reel" src="showreel.mp4" poster="img/chess.webp" muted loop playsinline preload="auto" aria-label="Showreel with short cuts from six films. Click the picture to cut to the next film."></video>
+  <div class="grade" aria-hidden="true"></div>
+  <div class="shade" aria-hidden="true"></div>
+  <div class="wipe" aria-hidden="true"><b>Graded</b><i></i><b>Original</b></div>
+  <div class="razor" aria-hidden="true"></div>
+  <div class="wrap">
+    <h1 id="title" aria-label="Every brand has a story. Let’s tell yours."><span aria-hidden="true">Every brand</span><span aria-hidden="true">has a story.</span><span aria-hidden="true">Let’s tell yours.</span></h1>
+    <div class="pitch">
+      <p>I’m Sampath, a graphic designer and video editor. I bring ideas to life through creative visuals, AI films and edits that hold attention.</p>
+      <a class="btn big" href="#contact">Start a project</a>
+      <a class="btn ghost big" href="#work">View my work</a>
+    </div>
+    <div class="timeline glass">
+      <div class="now"><strong id="nowTitle">64 Gambit Chess Tournament</strong><a id="nowLink" href="https://drive.google.com/file/d/1yOKFOm0WNknLw_CH8D7-3qGGbW7zYVPD/view" target="_blank" rel="noopener">Watch the full film</a><button id="play" type="button">Play</button></div>
+      <input id="scrub" type="range" min="0" max="15" step="0.04" value="0" aria-label="Scrub the showreel">
+      <div class="track"><div id="clips" class="clips"></div><div id="line" class="line" aria-hidden="true"></div></div>
+    </div>
+  </div>
+</header>
+<canvas id="wave" class="wave" aria-hidden="true"></canvas>
+
+<main>
+  <section id="work" class="work">
+    <div class="wrap">
+      <h2>Selected work</h2>
+      <div id="films" class="grid"></div>
+    </div>
+  </section>
+
+  <section class="posters" aria-labelledby="ph">
+    <div class="wrap head">
+      <h2 id="ph">Posters and stories</h2>
+      <div class="arrows"><button type="button" id="prev" class="glass" aria-label="Previous poster">‹</button><button type="button" id="next" class="glass" aria-label="Next poster">›</button></div>
+    </div>
+    <div id="rail" class="rail" tabindex="0" aria-label="Posters, scroll sideways">
+      <figure data-tilt><img src="img/p-newyear.webp" width="640" height="1138" loading="lazy" alt="Sam Story New Year 2026 poster with a camera lens as the zero"><figcaption class="glass">New Year 2026, Sam Story</figcaption></figure>
+      <figure data-tilt><img src="img/p-ues.webp" width="640" height="1138" loading="lazy" alt="UES Headphones poster with a dark green classic car, headlights on"><figcaption class="glass">Drive Mode, UES Headphones</figcaption></figure>
+      <figure data-tilt><img src="img/p-milestone.webp" width="640" height="1138" loading="lazy" alt="Milestone Studios Pongal greeting with a clay pot and sugarcane"><figcaption class="glass">Pongal, Milestone Studios</figcaption></figure>
+      <figure data-tilt><img src="img/p-christmas.webp" width="640" height="1138" loading="lazy" alt="Sam Story Christmas poster with a tree made of film strip"><figcaption class="glass">Christmas 2026, Sam Story</figcaption></figure>
+      <figure data-tilt><img src="img/p-wall.webp" width="1200" height="675" loading="lazy" alt="Sam Story wall poster with five black and white portraits"><figcaption class="glass">Wall poster, Sam Story</figcaption></figure>
+    </div>
+  </section>
+
+  <section id="services" class="services">
+    <img class="back" src="img/chess.webp" width="1600" height="667" loading="lazy" alt="">
+    <div class="wrap">
+      <h2>What I can make for you</h2>
+      <div class="bento">
+        <article class="glass a"><h3>AI films</h3><p>Brand films, ads and festival greetings made with AI video, then edited and finished with sound. Made for shops, events and online stores.</p></article>
+        <article class="glass b"><h3>Promo editing</h3><p>Promotional videos, teasers and trailers that highlight your key message, with motion graphics and sound design.</p></article>
+        <article class="glass c"><h3>Logo design</h3><p>Memorable logos that reflect your brand, with custom typography, icons and brand marks for digital and print.</p></article>
+        <article class="glass d"><h3>Graphic design</h3><p>Graphics, illustrations and layouts for digital and print that say the idea clearly and lift your brand.</p></article>
+        <article class="glass e"><h3>Sound FX and mixing</h3><p>Sound effects and audio mixing for a polished, immersive video.</p></article>
+        <article class="glass f"><h3>UI and landing pages</h3><p>Modern, responsive pages and interfaces built around engagement, usability and conversion.</p><a href="https://www.figma.com/proto/7QIdz4kOmXSZSaMECAS8a2/mail-stone-web-site?page-id=0%3A1&amp;node-id=1-2&amp;scaling=scale-down-width&amp;content-scaling=fixed&amp;starting-point-node-id=7%3A2&amp;hide-ui=1" target="_blank" rel="noopener">Open a design in Figma</a></article>
+        <article class="glass g"><h3>Event photo and video</h3><p>High-quality photos and videos of your event, with every detail preserved.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="software" class="software">
+    <div class="wrap">
+      <h2>Software I work in</h2>
+      <p>This is one of my real timelines: a YouTube edit in DaVinci Resolve.</p>
+      <div class="desk">
+        <img data-tilt src="img/resolve.webp" width="1600" height="858" loading="lazy" alt="DaVinci Resolve edit page with a busy multi-track timeline for a YouTube video">
+        <ul id="dock" class="dock glass"></ul>
+      </div>
+      <p class="also">I also use Canva, MS Word, Google Docs and Grammarly.</p>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <div class="wrap">
+      <div class="photo"><img src="img/sampath.webp" width="1000" height="1000" loading="lazy" alt="Portrait of Sampath in glasses with window light behind"></div>
+      <div class="glass bio">
+        <h2>I’m Sampath, the person behind Sam Story</h2>
+        <p>I blend video editing with UI/UX design. I turn raw footage and complex ideas into clear, compelling videos and user-friendly digital products.</p>
+        <p>I came to UI/UX because I wanted to close the gap between complex ideas and simple experiences. I work through user research, wireframes and prototypes, and I believe good design is invisible: people reach their goal without effort.</p>
+        <div class="row">
+          <a class="btn" href="https://samstory1996.github.io/about-sam-story/sampath%20New%20resume..pdf" target="_blank" rel="noopener">Download resume</a>
+          <a class="btn ghost" href="https://www.linkedin.com/in/sampath-sam-238315349/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn ghost" href="https://www.instagram.com/_sam_story__/" target="_blank" rel="noopener">Instagram</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <div>
+        <h2>Tell me about your project</h2>
+        <p>Fill in what you know and send it by email, or copy it into an Instagram message.</p>
+        <ul>
+          <li><a href="mailto:sampathsam275@gmail.com">sampathsam275@gmail.com</a></li>
+          <li><a href="https://www.instagram.com/_sam_story__/" target="_blank" rel="noopener">@_sam_story__ on Instagram</a></li>
+        </ul>
+      </div>
+      <form id="brief" class="glass" novalidate>
+        <div class="two">
+          <label for="f-name">Your name<input id="f-name" name="name" autocomplete="name" required></label>
+          <label for="f-phone">Phone<input id="f-phone" name="phone" type="tel" autocomplete="tel"></label>
+        </div>
+        <div class="two">
+          <label for="f-service">What do you need?
+            <select id="f-service" name="service"><option>AI film</option><option>Promo or video editing</option><option>Logo or logo animation</option><option>Graphic design</option><option>Sound FX and mixing</option><option>UI or landing page</option><option>Event photo and video</option><option>Not sure yet</option></select></label>
+          <label for="f-place">Location<input id="f-place" name="place" autocomplete="address-level2"></label>
+        </div>
+        <label for="f-about">About the project<textarea id="f-about" name="about" rows="4" required></textarea></label>
+        <div class="row">
+          <button class="btn big" type="submit">Email the brief</button>
+          <button class="btn ghost big" type="button" id="copy">Copy the brief</button>
+        </div>
+        <p id="status" role="status"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap"><img src="img/logo.webp" width="480" height="310" alt="Sam Story"><p>© <span id="year">2026</span> J. Sampath, editor and UI graphics designer. All rights reserved.</p><a href="#top">Back to top</a></div></footer>
+<script src="script.js"></script>
+</body>
+</html>
